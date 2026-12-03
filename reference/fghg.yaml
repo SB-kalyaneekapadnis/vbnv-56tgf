@@ -41,6 +41,24 @@ paths:
       description: Retrieve the information of the user with the matching user ID.
       x-stoplight:
         id: 5j5k321unbise
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                dfg:
+                  type: string
+                  x-stoplight:
+                    id: 8xd0d9ant7ff9
+                jhgnb:
+                  type: string
+                  x-stoplight:
+                    id: 685yjdo17bmjw
+                zxcv:
+                  type: string
+                  x-stoplight:
+                    id: 77do393q279zt
     patch:
       summary: Update User Information
       operationId: patch-users-userId
